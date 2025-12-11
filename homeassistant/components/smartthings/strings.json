@@ -74,6 +74,9 @@
       }
     },
     "button": {
+      "reset_hood_filter": {
+        "name": "Reset filter"
+      },
       "reset_water_filter": {
         "name": "Reset water filter"
       },
@@ -410,6 +413,9 @@
           "quick_preheat": "Quick preheat",
           "simmer": "Simmer"
         }
+      },
+      "hood_filter_usage": {
+        "name": "Filter usage"
       },
       "infrared_level": {
         "name": "Infrared level"
